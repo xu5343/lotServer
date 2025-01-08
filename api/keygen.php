@@ -12,6 +12,7 @@ if (php_sapi_name() === 'cli') {
     Usage: 
         php keygen.php [mac]
         For example, php keygen.php 00:00:00:00:00:00
+        http://xxxx/keygen.php?ver=1&mac=00:26:9e:1d:0c:24&dd
     ");
     }
     $mac = $argv[1];
